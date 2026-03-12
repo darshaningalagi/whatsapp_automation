@@ -1,0 +1,8 @@
+2026/03/02-23:54:43.152 5 Reusing MANIFEST /home/darshan/darshan/project/whatsapp_buis_auto/chrome_profile/Default/Local Storage/leveldb/MANIFEST-000001
+2026/03/02-23:54:43.157 5 Recovering log #4
+2026/03/02-23:54:43.157 5 Level-0 table #7: started
+2026/03/02-23:54:43.159 5 Level-0 table #7: 19438 bytes OK
+2026/03/02-23:54:43.159 5 Recovering log #7
+2026/03/02-23:54:43.160 5 Reusing old log /home/darshan/darshan/project/whatsapp_buis_auto/chrome_profile/Default/Local Storage/leveldb/000007.log 
+2026/03/02-23:54:43.161 5 Delete type=2 #8
+2026/03/02-23:54:43.161 5 Delete type=0 #4
